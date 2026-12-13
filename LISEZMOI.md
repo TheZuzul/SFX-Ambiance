@@ -1,4 +1,6 @@
-# SFX Ambiance — sons d'ambiance pour Android (usage privé)
+# SFX Ambiance — guide technique
+
+Présentation et mode d'emploi de l'application : voir [README.md](README.md). Ce guide détaille la construction, la signature et la publication.
 
 Application Android en Java pur, sans aucune bibliothèque externe. Android 8.0 ou plus récent.
 
@@ -41,7 +43,10 @@ Le dépôt contient tout le nécessaire : `.github/workflows/build.yml`, `app/bu
 
    Ne mettez jamais le fichier `.jks` lui-même dans le dépôt.
 3. **Construire.** Chaque envoi déclenche la construction : onglet Actions → dernière exécution → artefact « SFX-Ambiance-apk ».
-4. **Publier une version.** Créez une étiquette, par exemple `git tag v1.3 && git push origin v1.3`. L'APK est alors joint automatiquement à une « Release » GitHub, téléchargeable depuis le téléphone.
+4. **Publier une version.** Sur la page du dépôt : **Releases → Draft a new release**. Choisissez une étiquette (`1.4`, `v1.4`… le nom est libre), puis **Publish release**. L'APK est construit et joint automatiquement à la Release en une minute environ.
+5. **Compléter une Release sans APK.** **Actions → Construire l'APK → Run workflow**, puis indiquez l'étiquette de la Release (par exemple `1.3`) dans le champ « Étiquette d'une Release existante ».
+
+Avant chaque nouvelle version, augmentez `versionCode` et `versionName` dans `app/build.gradle` (et dans `AndroidManifest.xml` et `build.sh` pour la construction manuelle).
 
 ## Créer une clé de signature avec keytool
 Uniquement si vous n'avez pas encore de clé : un APK signé avec une nouvelle clé ne s'installe pas par-dessus une version signée avec une autre clé. Il faudrait désinstaller l'app, et vos dossiers et boutons seraient perdus.
