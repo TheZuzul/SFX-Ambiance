@@ -77,13 +77,3 @@ Repères sur les boutons :
 | `outils/creer-cle.sh`, `outils/creer-cle.ps1` | création d'une clé de signature avec keytool |
 | `build.sh` | construction manuelle en ligne de commande |
 | [`LISEZMOI.md`](LISEZMOI.md) | guide détaillé : signature, secrets GitHub, publication d'une version |
-
-## Construire et publier une version
-
-- **Sur GitHub (recommandé).** Chaque envoi construit l'APK : onglet **Actions** → construction → artefact « SFX-Ambiance-apk ».
-- **Publier une version.** Publiez une Release (**Releases → Draft a new release**, étiquette au choix, par exemple `1.4`) : l'APK y est joint automatiquement en une minute environ.
-- **Compléter une Release déjà publiée.** Si une Release n'a pas d'APK : **Actions → Construire l'APK → Run workflow**, puis indiquez son étiquette dans le champ prévu.
-- **Signature.** La signature avec votre clé personnelle se règle une fois pour toutes avec 4 secrets du dépôt. Détails dans [LISEZMOI.md](LISEZMOI.md).
-- **Localement.** Android Studio (Build → Build APK(s)) ou `build.sh`.
-
-Pensez à augmenter `versionCode` et `versionName` dans `app/build.gradle` avant chaque nouvelle version, sinon Android refusera la mise à jour.
