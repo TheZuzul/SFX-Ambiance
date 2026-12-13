@@ -1,3 +1,18 @@
+# SFX Ambiance — sons d'ambiance pour Android
+# Copyright (C) 2026 TheZuzul
+#
+# Ce programme est un logiciel libre : vous pouvez le redistribuer et/ou le
+# modifier selon les termes de la Licence publique générale GNU (GNU GPL),
+# publiée par la Free Software Foundation, soit la version 3 de la licence,
+# soit (à votre choix) toute version ultérieure.
+#
+# Ce programme est distribué dans l'espoir qu'il sera utile, mais SANS AUCUNE
+# GARANTIE, sans même la garantie implicite de QUALITÉ MARCHANDE ou
+# d'ADÉQUATION À UN USAGE PARTICULIER. Voir le fichier LICENSE (texte officiel
+# en anglais) ou <https://www.gnu.org/licenses/>.
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 # Crée une clé de signature personnelle (keystore PKCS12) avec keytool, sous Windows,
 # puis prépare la valeur base64 à coller dans le secret GitHub SIGNING_KEYSTORE_BASE64.
 #

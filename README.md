@@ -4,7 +4,7 @@ Une table de bruitage pour Android : de grands boutons qui lancent des sons d'am
 
 Pensée pour l'animation de parties de jeu de rôle, la lecture à voix haute ou l'ambiance d'une pièce. Elle joue **en même temps que votre musique**, sans la couper ni la baisser.
 
-Application privée, non commerciale, hors Play Store. Android 8.0 ou plus récent.
+Application privée, non commerciale, hors Play Store. Android 8.0 ou plus récent. Logiciel libre sous licence **GNU GPL v3 ou ultérieure**.
 
 ---
 
@@ -77,3 +77,19 @@ Repères sur les boutons :
 | `outils/creer-cle.sh`, `outils/creer-cle.ps1` | création d'une clé de signature avec keytool |
 | `build.sh` | construction manuelle en ligne de commande |
 | [`LISEZMOI.md`](LISEZMOI.md) | guide détaillé : signature, secrets GitHub, publication d'une version |
+| [`LICENSE`](LICENSE) | texte officiel de la licence GNU GPL v3 |
+
+## Licence
+
+Copyright (C) 2026 TheZuzul
+
+SFX Ambiance est un logiciel libre, distribué sous la **Licence publique générale GNU, version 3 ou (à votre choix) toute version ultérieure** (`GPL-3.0-or-later`). Le texte officiel, en anglais, figure dans le fichier [LICENSE](LICENSE).
+
+Concrètement :
+- vous pouvez utiliser, étudier, modifier et redistribuer le programme ;
+- toute version redistribuée, modifiée ou non, doit rester sous la même licence et être accompagnée de son code source ;
+- le programme est fourni **sans aucune garantie**.
+
+Chaque fichier source porte l'en-tête `SPDX-License-Identifier: GPL-3.0-or-later`.
+
+Les sons que vous importez ne font pas partie du logiciel : ils restent soumis à leur propre licence.

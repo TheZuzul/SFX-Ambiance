@@ -2,6 +2,8 @@
 
 Présentation et mode d'emploi de l'application : voir [README.md](README.md). Ce guide détaille la construction, la signature et la publication.
 
+Licence : GNU GPL v3 ou ultérieure, voir [LICENSE](LICENSE). Tout nouveau fichier source doit reprendre l'en-tête de licence des fichiers existants (ligne `SPDX-License-Identifier: GPL-3.0-or-later`).
+
 Application Android en Java pur, sans aucune bibliothèque externe. Android 8.0 ou plus récent.
 
 ## Fonctionnement

@@ -1,3 +1,19 @@
+<!--
+    SFX Ambiance — sons d'ambiance pour Android
+    Copyright (C) 2026 TheZuzul
+
+    Ce programme est un logiciel libre : vous pouvez le redistribuer et/ou le
+    modifier selon les termes de la Licence publique générale GNU (GNU GPL),
+    publiée par la Free Software Foundation, soit la version 3 de la licence,
+    soit (à votre choix) toute version ultérieure.
+
+    Ce programme est distribué dans l'espoir qu'il sera utile, mais SANS AUCUNE
+    GARANTIE, sans même la garantie implicite de QUALITÉ MARCHANDE ou
+    d'ADÉQUATION À UN USAGE PARTICULIER. Voir le fichier LICENSE (texte officiel
+    en anglais) ou <https://www.gnu.org/licenses/>.
+
+    SPDX-License-Identifier: GPL-3.0-or-later
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
