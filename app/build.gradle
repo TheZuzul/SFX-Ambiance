@@ -1,0 +1,50 @@
+plugins {
+    id "com.android.application"
+}
+
+// Signature : sur GitHub, la clé personnelle est fournie par les « secrets » du dépôt
+// (voir LISEZMOI.md). Sans ces variables, la clé de débogage locale est utilisée.
+def ksPath = System.getenv("SIGNING_KEYSTORE_PATH")
+
+android {
+    namespace "fr.prive.ambiance"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "fr.prive.ambiance"
+        minSdk 26
+        targetSdk 34
+        versionCode 5
+        versionName "1.3"
+    }
+
+    signingConfigs {
+        perso {
+            if (ksPath) {
+                storeFile file(ksPath)
+                storePassword System.getenv("SIGNING_STORE_PASSWORD")
+                keyAlias System.getenv("SIGNING_KEY_ALIAS")
+                keyPassword System.getenv("SIGNING_KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig ksPath ? signingConfigs.perso : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // Appli privée hors Play Store : les contrôles de publication du Play Store
+    // (ex. version cible minimale exigée) ne doivent pas bloquer la construction.
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}
