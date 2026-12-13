@@ -81,8 +81,6 @@ Repères sur les boutons :
 
 ## Licence
 
-Copyright (C) 2026 TheZuzul
-
 SFX Ambiance est un logiciel libre, distribué sous la **Licence publique générale GNU, version 3 ou (à votre choix) toute version ultérieure** (`GPL-3.0-or-later`). Le texte officiel, en anglais, figure dans le fichier [LICENSE](LICENSE).
 
 Concrètement :
@@ -91,5 +89,7 @@ Concrètement :
 - le programme est fourni **sans aucune garantie**.
 
 Chaque fichier source porte l'en-tête `SPDX-License-Identifier: GPL-3.0-or-later`.
+
+Aucun nom d'auteur n'est revendiqué : le projet n'affiche pas de mention de copyright, seulement sa licence libre.
 
 Les sons que vous importez ne font pas partie du logiciel : ils restent soumis à leur propre licence.

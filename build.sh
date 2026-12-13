@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 # SFX Ambiance — sons d'ambiance pour Android
-# Copyright (C) 2026 TheZuzul
 #
 # Ce programme est un logiciel libre : vous pouvez le redistribuer et/ou le
 # modifier selon les termes de la Licence publique générale GNU (GNU GPL),
@@ -36,7 +35,7 @@ sed -e "s#<manifest #<manifest package=\"$PKG\" #" \
 "$AAPT2" compile --dir "$SRC/res" -o "$OUT/res/res.zip"
 "$AAPT2" link -I "$ANDROID_JAR" --manifest "$OUT/AndroidManifest.xml" \
     -o "$OUT/base.apk" --java "$OUT/gen" --auto-add-overlay \
-    --min-sdk-version 26 --target-sdk-version 34 --version-code 5 --version-name 1.3 \
+    --min-sdk-version 26 --target-sdk-version 34 --version-code 6 --version-name 1.3.1 \
     "$OUT/res/res.zip"
 
 javac -encoding UTF-8 --release 8 -nowarn -Xlint:-options \

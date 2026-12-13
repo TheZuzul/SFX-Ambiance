@@ -1,6 +1,5 @@
 /*
  * SFX Ambiance — sons d'ambiance pour Android
- * Copyright (C) 2026 TheZuzul
  *
  * Ce programme est un logiciel libre : vous pouvez le redistribuer et/ou le
  * modifier selon les termes de la Licence publique générale GNU (GNU GPL),
@@ -963,7 +962,11 @@ public class MainActivity extends Activity implements AudioEngine.Listener {
                         + "• « + » dans un dossier : nouveau bouton.\n\n"
                         + "Les sons sont joués en parallèle de votre lecteur de musique sans l'interrompre. "
                         + "Le volume de chaque bouton s'applique à l'intérieur du volume « multimédia » du téléphone.\n\n"
-                        + "▶ = en lecture · ⏱ = en attente de la prochaine répétition · ≈ = répétition aléatoire (bouton en surbrillance renforcée).")
+                        + "▶ = en lecture · ⏱ = en attente de la prochaine répétition · ≈ = répétition aléatoire (bouton en surbrillance renforcée)."
+                        + "\n\nLogiciel libre sous licence GNU GPL version 3 ou ultérieure : "
+                        + "vous pouvez l'utiliser, l'étudier, le modifier et le redistribuer selon les termes de cette licence. "
+                        + "Fourni sans aucune garantie.\n"
+                        + "Code source : github.com/TheZuzul/SFX-Ambiance")
                 .setPositiveButton("OK", null).show();
     }
 }
