@@ -54,6 +54,12 @@ jobs:
           mkdir -p sortie
           cp app/build/outputs/apk/release/*.apk "sortie/SFX Ambiance.apk"
 
+      - name: Vérifier la signature
+        run: |
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$BT/apksigner" verify --print-certs "sortie/SFX Ambiance.apk" | grep -E "DN|SHA-256"
+          echo "Votre clé personnelle doit afficher le SHA-256 : 8590a1e30e1d015236dc7725df719d208fa951dc2293a990ea66ade16d2a38ad"
+
       - uses: actions/upload-artifact@v4
         with:
           name: SFX-Ambiance-apk
